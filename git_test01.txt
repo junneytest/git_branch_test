@@ -5,7 +5,11 @@ a
 sdf
 
 stage1
+<<<<<<< HEAD
 prd2
+=======
+prd1
+>>>>>>> prd1
 asd
 fa
 
